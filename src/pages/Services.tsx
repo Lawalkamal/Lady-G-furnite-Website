@@ -24,7 +24,7 @@ const services = [
     fullDesc: "Our sofa upholstery service breathes new life into your seating. Whether you need a complete reupholstering or a custom-built sofa from scratch, our artisans work with premium fabrics including Italian velvet, genuine leather, and high-performance linens to create pieces that are both beautiful and durable.",
     features: ["Complete reupholstering", "Custom sofa builds", "Fabric selection consultation", "Foam replacement & upgrades", "Structural repairs", "Stain-resistant treatments"],
     image: "/images/portfolio-5.jpg",
-    price: "From ₦150,000",
+    price: "",
   },
   {
     icon: Armchair,
@@ -33,7 +33,7 @@ const services = [
     fullDesc: "From dining chairs to accent armchairs, we create custom seating that perfectly matches your style and space. Each chair is built with solid hardwood frames and upholstered in your choice of fabric or leather, ensuring both comfort and longevity.",
     features: ["Dining chairs", "Accent armchairs", "Office chairs", "Outdoor seating", "Ergonomic design options", "Custom wood finishes"],
     image: "/images/portfolio-1.jpg",
-    price: "From ₦75,000",
+    price: "",
   },
   {
     icon: Bed,
@@ -42,7 +42,7 @@ const services = [
     fullDesc: "Create the bedroom of your dreams with our custom bed frames and upholstered headboards. Available in all standard sizes and custom dimensions, our beds combine sturdy construction with luxurious finishes for the perfect night's sleep.",
     features: ["King, Queen & custom sizes", "Upholstered headboards", "Storage bed options", "Platform & canopy styles", "Matching side tables", "Premium mattress support"],
     image: "/images/portfolio-2.jpg",
-    price: "From ₦200,000",
+    price: "",
   },
   {
     icon: Paintbrush,
@@ -51,7 +51,7 @@ const services = [
     fullDesc: "Don't discard your beloved furniture — restore it. Our restoration experts carefully repair, refinish, and reupholster antique and worn pieces, preserving their character while enhancing their beauty and functionality for years to come.",
     features: ["Wood refinishing", "Upholstery replacement", "Structural repairs", "Antique restoration", "Color matching", "Protective finishing"],
     image: "/images/portfolio-3.jpg",
-    price: "From ₦50,000",
+    price: "",
   },
   {
     icon: LayoutGrid,
@@ -60,7 +60,7 @@ const services = [
     fullDesc: "Our interior furniture design service provides end-to-end solutions for your home or office. We work closely with you to understand your vision, then create a cohesive furniture plan that maximizes both aesthetics and functionality.",
     features: ["Space planning", "Concept development", "3D visualization", "Custom furniture design", "Complete room packages", "Installation & styling"],
     image: "/images/portfolio-7.jpg",
-    price: "Custom Quote",
+    price: "",
   },
   {
     icon: Building2,
@@ -69,7 +69,7 @@ const services = [
     fullDesc: "Elevate your workspace with our executive office furniture collection. From ergonomic desks to conference tables and executive seating, we create professional environments that inspire productivity and impress clients.",
     features: ["Executive desks", "Conference tables", "Ergonomic seating", "Reception furniture", "Storage solutions", "Cable management"],
     image: "/images/portfolio-4.jpg",
-    price: "From ₦100,000",
+    price: "",
   },
 ];
 
@@ -161,7 +161,7 @@ export default function ServicesPage() {
                       Request Quote <ArrowRight className="w-4 h-4" />
                     </Link>
                     <a
-                      href="https://wa.me/2348012345678"
+                      href="https://wa.me/2347040271685"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center justify-center gap-2 bg-dark-wood text-white px-6 py-3 rounded-lg font-sans text-sm font-medium hover:bg-dark-wood/90 transition-colors"

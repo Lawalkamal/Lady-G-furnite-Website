@@ -18,9 +18,9 @@ import {
 gsap.registerPlugin(ScrollTrigger);
 
 const contactInfo = [
-  { icon: Phone, label: "Phone", value: "+234 801 234 5678", href: "tel:+2348012345678" },
-  { icon: Mail, label: "Email", value: "hello@ladyg-furniture.ng", href: "mailto:hello@ladyg-furniture.ng" },
-  { icon: MapPin, label: "Showroom", value: "12 Furniture Lane, Lekki Phase 1, Lagos, Nigeria", href: "#" },
+  { icon: Phone, label: "Phone", value: "+234 704 027 1685", href: "tel:+2347040271685" },
+  { icon: Mail, label: "Email", value: "kega297@yahoo.com", href: "mailto:kega297@yahoo.com" },
+  { icon: MapPin, label: "Showroom", value: "7 B A Street, Shagari Estate, Ipaja Lagos, Nigeria", href: "#" },
   { icon: Clock, label: "Business Hours", value: "Mon - Sat: 9:00 AM - 6:00 PM", href: "#" },
 ];
 
@@ -117,7 +117,7 @@ export default function Contact() {
 
               {/* WhatsApp CTA */}
               <a
-                href="https://wa.me/2348012345678"
+                href="https://wa.me/2347040271685"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="fade-up flex items-center justify-center gap-3 bg-green-600 hover:bg-green-700 text-white px-6 py-4 rounded-xl font-sans text-sm font-semibold transition-colors mb-6"
@@ -234,9 +234,9 @@ export default function Contact() {
                     <MapPin className="w-7 h-7 text-cream" />
                   </div>
                   <h3 className="font-serif text-2xl text-cream mb-2">Visit Our Showroom</h3>
-                  <p className="font-sans text-sm text-cream/60 mb-4">12 Furniture Lane, Lekki Phase 1, Lagos</p>
+                  <p className="font-sans text-sm text-cream/60 mb-4">7 B A Street, Shagari Estate, Ipaja Lagos, Nigeria</p>
                   <a
-                    href="https://maps.google.com"
+                    href="https://www.google.com/maps/place/7+B+A+St,+Ipaja,+Lagos+102213,+Lagos/@6.6112979,3.2857558,470m/data=!3m1!1e3!4m6!3m5!1s0x103b90f7c408dc61:0xc0f2ffd5f60e1f9a!8m2!3d6.6112042!4d3.2869595!16s%2Fg%2F11z4d18smc?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 bg-cream text-dark-wood px-6 py-3 rounded-lg font-sans text-sm font-medium hover:bg-terracotta hover:text-cream transition-colors"

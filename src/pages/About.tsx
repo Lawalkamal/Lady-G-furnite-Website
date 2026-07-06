@@ -26,11 +26,11 @@ const whyChooseUs = [
 ];
 
 const milestones = [
-  { year: "2014", title: "Founded", description: "LADYG-FURNITURE was established in Lagos with a vision to bring luxury furniture to Nigerian homes." },
-  { year: "2016", title: "First Showroom", description: "Opened our flagship showroom in Lekki Phase 1, showcasing over 50 unique furniture designs." },
-  { year: "2018", title: "500th Project", description: "Completed our 500th custom furniture project for clients across Nigeria." },
-  { year: "2020", title: "Expansion", description: "Launched our office furniture division and expanded delivery to all 36 states." },
-  { year: "2023", title: "Award Winning", description: "Recognized as Nigeria's Best Luxury Furniture Brand by the Interior Design Association." },
+  { year: "2020", title: "Founded", description: "LADYG-FURNITURE was established in Lagos with a vision to bring luxury furniture to Nigerian homes." },
+  { year: "2021", title: "First Showroom", description: "Opened our flagship showroom in Lekki Phase 1, showcasing over 50 unique furniture designs." },
+  { year: "2022", title: "100th Project", description: "Completed our 500th custom furniture project for clients across Nigeria." },
+  { year: "2023", title: "Expansion", description: "Launched our office furniture division and expanded delivery to all 36 states." },
+  { year: "2024", title: "Award Winning", description: "Recognized as Nigeria's Best Luxury Furniture Brand by the Interior Design Association." },
   { year: "2025", title: "New Heights", description: "Continuing to innovate with sustainable materials and modern designs for the contemporary Nigerian home." },
 ];
 
@@ -98,9 +98,9 @@ export default function About() {
                 Today, our team of over 30 skilled artisans produces custom furniture for homes, offices, hotels, and restaurants across all 36 states of Nigeria. Each piece tells a story of dedication, skill, and passion for the craft.
               </p>
               <div className="flex gap-8">
-                <div><p className="font-serif text-3xl text-terracotta">30+</p><p className="font-sans text-xs text-warm-wood uppercase tracking-wider mt-1">Artisans</p></div>
+                <div><p className="font-serif text-3xl text-terracotta">10+</p><p className="font-sans text-xs text-warm-wood uppercase tracking-wider mt-1">Artisans</p></div>
                 <div className="w-px bg-warm-wood/20" />
-                <div><p className="font-serif text-3xl text-terracotta">36</p><p className="font-sans text-xs text-warm-wood uppercase tracking-wider mt-1">States Served</p></div>
+                <div><p className="font-serif text-3xl text-terracotta">25</p><p className="font-sans text-xs text-warm-wood uppercase tracking-wider mt-1">States Served</p></div>
                 <div className="w-px bg-warm-wood/20" />
                 <div><p className="font-serif text-3xl text-terracotta">100%</p><p className="font-sans text-xs text-warm-wood uppercase tracking-wider mt-1">Satisfaction</p></div>
               </div>
@@ -110,7 +110,7 @@ export default function About() {
                 <img src="/images/about-room.jpg" alt="LADYG-FURNITURE workshop" className="w-full h-[450px] sm:h-[550px] object-cover" />
               </div>
               <div className="absolute -bottom-6 -left-4 sm:-left-6 bg-white rounded-2xl shadow-card p-5 sm:p-6 max-w-[200px]">
-                <p className="font-serif text-5xl text-terracotta">10+</p>
+                <p className="font-serif text-5xl text-terracotta">7+</p>
                 <p className="font-sans text-sm text-warm-wood mt-1">Years of Crafting Beautiful Spaces</p>
               </div>
               <div className="absolute -top-4 -right-4 w-24 h-24 border-2 border-terracotta/20 rounded-xl -z-10" />

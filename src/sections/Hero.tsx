@@ -13,7 +13,14 @@ export default function Hero() {
       gsap.fromTo(
         chairRef.current,
         { scale: 0.8, opacity: 0, y: 60 },
-        { scale: 1, opacity: 1, y: 0, duration: 1.2, ease: "power3.out", delay: 0.3 }
+        {
+          scale: 1,
+          opacity: 1,
+          y: 0,
+          duration: 1.2,
+          ease: "power3.out",
+          delay: 0.3,
+        },
       );
 
       // Text entrance animation
@@ -22,7 +29,14 @@ export default function Hero() {
         gsap.fromTo(
           textElements,
           { y: 50, opacity: 0 },
-          { y: 0, opacity: 1, duration: 0.8, stagger: 0.15, ease: "power2.out", delay: 0.6 }
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.8,
+            stagger: 0.15,
+            ease: "power2.out",
+            delay: 0.6,
+          },
         );
       }
 
@@ -59,7 +73,10 @@ export default function Hero() {
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 w-full py-24 lg:py-0">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Text Content */}
-          <div ref={textRef} className="order-2 lg:order-1 text-center lg:text-left">
+          <div
+            ref={textRef}
+            className="order-2 lg:order-1 text-center lg:text-left"
+          >
             <div className="hero-text-item">
               <span className="inline-block font-sans text-xs sm:text-sm uppercase tracking-[0.3em] text-terracotta font-semibold mb-4">
                 Nigerian Luxury Furniture
@@ -69,10 +86,8 @@ export default function Hero() {
             <h1 className="hero-text-item font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl text-dark-wood leading-[1.1] mb-6">
               Luxury Furniture
               <br />
-              Crafted for{" "}
-              <span className="text-terracotta">Comfort</span>
-              <br />
-              & Style
+              Crafted for <span className="text-terracotta">Comfort</span>
+              <br />& Style
             </h1>
 
             <p className="hero-text-item font-sans text-base sm:text-lg text-warm-wood max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed">
@@ -100,21 +115,27 @@ export default function Hero() {
             {/* Stats */}
             <div className="hero-text-item flex gap-8 sm:gap-12 mt-12 justify-center lg:justify-start">
               <div>
-                <p className="font-serif text-3xl sm:text-4xl text-dark-wood">500+</p>
+                <p className="font-serif text-3xl sm:text-4xl text-dark-wood">
+                  200+
+                </p>
                 <p className="font-sans text-xs sm:text-sm text-warm-wood uppercase tracking-wider mt-1">
                   Projects
                 </p>
               </div>
               <div className="w-px bg-warm-wood/20" />
               <div>
-                <p className="font-serif text-3xl sm:text-4xl text-dark-wood">10+</p>
+                <p className="font-serif text-3xl sm:text-4xl text-dark-wood">
+                  10+
+                </p>
                 <p className="font-sans text-xs sm:text-sm text-warm-wood uppercase tracking-wider mt-1">
                   Years
                 </p>
               </div>
               <div className="w-px bg-warm-wood/20" />
               <div>
-                <p className="font-serif text-3xl sm:text-4xl text-dark-wood">50+</p>
+                <p className="font-serif text-3xl sm:text-4xl text-dark-wood">
+                  50+
+                </p>
                 <p className="font-sans text-xs sm:text-sm text-warm-wood uppercase tracking-wider mt-1">
                   Designs
                 </p>
@@ -141,7 +162,9 @@ export default function Hero() {
                 <p className="font-sans text-xs text-warm-wood uppercase tracking-wider">
                   Handcrafted
                 </p>
-                <p className="font-serif text-lg text-dark-wood">Premium Quality</p>
+                <p className="font-serif text-lg text-dark-wood">
+                  Premium Quality
+                </p>
               </div>
             </div>
           </div>

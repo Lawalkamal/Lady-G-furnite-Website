@@ -88,7 +88,7 @@ export default function Navbar() {
                 className="flex items-center gap-2 text-sm text-warm-wood hover:text-terracotta transition-colors"
               >
                 <Phone className="w-4 h-4" />
-                <span className="font-medium">+234 801 234 5678</span>
+                <span className="font-medium">+234 704 027 1685</span>
               </a>
               <Link
                 to="/contact"
@@ -153,7 +153,7 @@ export default function Navbar() {
                   className="flex items-center gap-2 text-warm-wood mb-4"
                 >
                   <Phone className="w-4 h-4" />
-                  <span className="font-medium">+234 801 234 5678</span>
+                  <span className="font-medium">+234 704 027 1685</span>
                 </a>
                 <Link
                   to="/contact"

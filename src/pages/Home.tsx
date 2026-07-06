@@ -106,9 +106,9 @@ export default function Home() {
                 </Link>
               </div>
               <div className="hero-text-item flex gap-8 sm:gap-12 mt-12 justify-center lg:justify-start">
-                <div><p className="font-serif text-3xl sm:text-4xl text-dark-wood">500+</p><p className="font-sans text-xs text-warm-wood uppercase tracking-wider mt-1">Projects</p></div>
+                <div><p className="font-serif text-3xl sm:text-4xl text-dark-wood">200+</p><p className="font-sans text-xs text-warm-wood uppercase tracking-wider mt-1">Projects</p></div>
                 <div className="w-px bg-warm-wood/20" />
-                <div><p className="font-serif text-3xl sm:text-4xl text-dark-wood">10+</p><p className="font-sans text-xs text-warm-wood uppercase tracking-wider mt-1">Years</p></div>
+                <div><p className="font-serif text-3xl sm:text-4xl text-dark-wood">7+</p><p className="font-sans text-xs text-warm-wood uppercase tracking-wider mt-1">Years</p></div>
                 <div className="w-px bg-warm-wood/20" />
                 <div><p className="font-serif text-3xl sm:text-4xl text-dark-wood">50+</p><p className="font-sans text-xs text-warm-wood uppercase tracking-wider mt-1">Designs</p></div>
               </div>
@@ -157,7 +157,7 @@ export default function Home() {
                 <img src="/images/about-room.jpg" alt="Luxury Nigerian interior" className="w-full h-[400px] sm:h-[500px] object-cover" />
               </div>
               <div className="absolute -bottom-6 -right-4 sm:-right-6 bg-terracotta text-cream rounded-2xl p-5 sm:p-6 shadow-card">
-                <p className="font-serif text-4xl sm:text-5xl">10+</p>
+                <p className="font-serif text-4xl sm:text-5xl">7+</p>
                 <p className="font-sans text-xs sm:text-sm uppercase tracking-wider mt-1 opacity-90">Years of<br />Excellence</p>
               </div>
               <div className="absolute -top-4 -left-4 w-20 h-20 border-2 border-terracotta/20 rounded-xl -z-10" />
